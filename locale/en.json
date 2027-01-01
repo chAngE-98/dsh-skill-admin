@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Skill Admin",
+    "description": "Adds a sidebar Skills panel to switch skills and hooks per workspace (denied by default; inherited by longest path prefix with explicit overrides), manage source folders, install skills from local folders, and delete them to the trash (visibility switches are kept and automatic hook settings cleared; DSH's native default user skills folder is protected and cannot be removed). Skills can be given a manual upstream source (GitHub, skills.sh, or ClawHub), checked for updates, and updated manually (the old version moves to the trash and can be restored; adapters are not upgraded automatically); the single toolbar Refresh button also checks every skill with an upstream source. Skills are manual-only (/name) by default. Automatic hooks are off by default, run the skill's own scripts unsandboxed with your environment, and are bound exactly to the installed version. /skill-admin still reports diagnostics, logs, and rollback checks."
+  }
+}

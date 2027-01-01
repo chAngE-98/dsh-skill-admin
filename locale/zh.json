@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Skill Admin",
+    "description": "在侧栏 Skills 面板按工作区开关 skill 与 Hook（默认拒绝；按最长路径前缀继承并可显式覆盖），管理来源目录、从本地目录安装或将 skill 删除到回收站（保留显示开关并清除自动 Hook 设置；受保护的默认用户技能目录不可移除）。可为 skill 手动设置上游（GitHub / skills.sh / ClawHub）、手动检查并更新（旧版本移入回收站，可回退；adapter 不自动升级），顶部单一“刷新”也会检查所有带上游的 skill。默认仅允许 /name 手动调用；自动 Hook 默认关闭，启用后以当前用户环境非沙箱运行 skill 自带脚本并按已安装版本精确绑定。仍可用 /skill-admin 查看诊断、日志与回退检查。"
+  }
+}

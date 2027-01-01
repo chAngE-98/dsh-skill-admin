@@ -1,0 +1,51 @@
+{
+  "id": "impeccable",
+  "title": "Impeccable design detector",
+  "skill": "impeccable",
+  "protocol": "claude-hook-json@1",
+  "upstream": {
+    "version": "4.13.22",
+    "versionFields": ["version", "metadata.version"]
+  },
+  "defaultEnabled": false,
+  "safety": {
+    "network": true,
+    "unsandboxed": true,
+    "mutatesFiles": false,
+    "note": "Runs the skill's own engine with the agent's environment and network; the engine may download its pinned binary on first use. Only enable for trusted skills."
+  },
+  "loopGuard": {
+    "maxAdvisoriesPerTurn": 3,
+    "maxContextChars": 6000
+  },
+  "events": {
+    "post-tool": {
+      "enabled": true,
+      "tools": ["write", "edit", "apply_patch"],
+      "command": {
+        "windows": ["{skillDir}\\scripts\\impeccable.cmd", "hook"],
+        "posix": ["{skillDir}/scripts/impeccable", "hook"]
+      },
+      "stdin": { "protocol": "claude-post-tool-use" },
+      "output": {
+        "format": "json",
+        "contextPaths": ["hookSpecificOutput.additionalContext"],
+        "ignorePatterns": ["No deterministic design-quality issues found"]
+      },
+      "timeoutMs": 15000
+    },
+    "turn-stop": {
+      "enabled": true,
+      "command": {
+        "windows": ["{skillDir}\\scripts\\impeccable.cmd", "hook"],
+        "posix": ["{skillDir}/scripts/impeccable", "hook"]
+      },
+      "stdin": { "protocol": "claude-stop" },
+      "output": {
+        "format": "json",
+        "contextPaths": ["hookSpecificOutput.additionalContext"]
+      },
+      "timeoutMs": 30000
+    }
+  }
+}

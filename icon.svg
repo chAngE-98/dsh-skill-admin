@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <defs>
+    <linearGradient id="sa-toolbox-grad" x1="6" y1="4" x2="30" y2="32" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3f6fd8"/>
+      <stop offset="1" stop-color="#1f9a8a"/>
+    </linearGradient>
+  </defs>
+  <rect x="2.5" y="2.5" width="31" height="31" rx="8.5" fill="url(#sa-toolbox-grad)"/>
+  <g stroke="#ffffff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M13.7 14.2v-2a2.4 2.4 0 0 1 2.4-2.4h3.8a2.4 2.4 0 0 1 2.4 2.4v2"/>
+    <rect x="8" y="14.2" width="20" height="12.6" rx="3.2"/>
+    <path d="M8 20.5h6.3"/>
+    <path d="M21.7 20.5h6.3"/>
+    <rect x="14.3" y="18.1" width="7.4" height="4.8" rx="1.6"/>
+  </g>
+</svg>
