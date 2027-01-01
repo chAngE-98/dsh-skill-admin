@@ -3,6 +3,8 @@
 A **DeepSeek Harness (DSH)** Host + Client plugin for organizing skills: per-workspace visibility and opt-in automation, local install/delete with trash rollback, a sidebar **Skills** panel, and **manual** upstream update checks and updates (GitHub, skills.sh, ClawHub).
 
 > This is a free convenience tool provided **as is**. The maintainer does not verify, audit, or endorse third-party skills, upstream repositories, or marketplaces. See [SUPPORT.md](SUPPORT.md) for the full usage boundary and disclaimer.
+>
+> Found a security issue? Please report it privately — see [SECURITY.md](SECURITY.md) (GitHub private vulnerability reporting preferred).
 
 ## Features
 

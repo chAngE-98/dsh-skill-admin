@@ -2,6 +2,17 @@
 
 All notable changes to Skill Admin are recorded here. The format loosely follows Keep a Changelog; versions follow SemVer.
 
+## [Unreleased]
+
+### Added
+
+- `SECURITY.md` with the security policy, supported versions, scope, and private reporting channels.
+- GitHub **Private vulnerability reporting** is enabled for the repository (preferred channel; email remains as fallback).
+
+### Changed
+
+- README now points to `SECURITY.md`; the public npm package includes `SECURITY.md`.
+
 ## [0.3.0] - 2027-01-01
 
 ### Added
